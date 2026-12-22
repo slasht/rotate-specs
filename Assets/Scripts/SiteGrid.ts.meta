@@ -1,0 +1,50 @@
+- !<AssetImportMetadata/a3a03914-4f70-45bc-91c0-b0bd9f499232>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> b414f11b-30ed-4f61-9a42-66af0c4db779
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> b414f11b-30ed-4f61-9a42-66af0c4db779
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 6d080078-ceef-4b05-9d37-87faa64cc904
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/6d080078-ceef-4b05-9d37-87faa64cc904>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: e893bac9-bed1-48fa-ab42-8352516fb131
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    material: false
+    region: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - region: belly
+      material: !<reference.Material> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input string region = "belly" {"hint":"belly or thigh"}'
+    - // @input Asset.Material material

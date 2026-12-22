@@ -1,0 +1,71 @@
+- !<AssetImportMetadata/acb97448-8c27-4531-b7c1-83981d2f7cb2>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> a7cea370-2d9d-4b63-b637-542e4ac7a150
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> a7cea370-2d9d-4b63-b637-542e4ac7a150
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> bcadb791-9ad6-4f41-8d44-58fce1ff30b2
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/bcadb791-9ad6-4f41-8d44-58fce1ff30b2>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: c1fb7552-89a0-4506-b0dd-21c083771611
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    attentionChime: false
+    bellyGrid: false
+    cameraObject: false
+    controls: false
+    infoCard: false
+    loggedChime: false
+    thighGrid: false
+    torso: false
+    weekMap: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - cameraObject: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      torso: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      bellyGrid: !<MappingBased.AssignableType_2> 00000000-0000-0000-0000-000000000000
+      thighGrid: !<MappingBased.AssignableType_3> 00000000-0000-0000-0000-000000000000
+      infoCard: !<MappingBased.AssignableType_4> 00000000-0000-0000-0000-000000000000
+      weekMap: !<MappingBased.AssignableType_5> 00000000-0000-0000-0000-000000000000
+      controls: !<MappingBased.AssignableType_6> 00000000-0000-0000-0000-000000000000
+      loggedChime: !<reference.AudioComponent> 00000000-0000-0000-0000-000000000000
+      attentionChime: !<reference.AudioComponent> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input SceneObject cameraObject
+    - // @input AssignableType_1 torso
+    - // @input AssignableType_2 bellyGrid
+    - // @input AssignableType_3 thighGrid
+    - // @input AssignableType_4 infoCard
+    - // @input AssignableType_5 weekMap
+    - // @input AssignableType_6 controls
+    - // @input Component.AudioComponent loggedChime
+    - // @input Component.AudioComponent attentionChime

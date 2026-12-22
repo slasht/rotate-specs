@@ -1,0 +1,50 @@
+- !<AssetImportMetadata/bad41f0f-26e3-475b-b72b-a82e50ac0268>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 8c2648d5-815e-4953-8d79-f471cf47b0fc
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 8c2648d5-815e-4953-8d79-f471cf47b0fc
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 1d684631-5c00-44af-89d5-357757457cb6
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/1d684631-5c00-44af-89d5-357757457cb6>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: ec65231d-5c67-4d37-80af-308ef76de9b5
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    fullCard: false
+    lineCard: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - fullCard: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      lineCard: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input SceneObject fullCard
+    - // @input SceneObject lineCard
