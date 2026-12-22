@@ -21,6 +21,12 @@ export class RotateTestKit {
     await sleep(200)
   }
 
+  /** Holds the aim long enough to see the target highlight, then pinches. For the demo. */
+  async aimAndPinch(name: string): Promise<void> {
+    await this.interactor.hover(findInteractableByName(name, undefined, true)!, 1000)
+    await this.pinch(name)
+  }
+
   /** Scenarios may share one running Lens, so each starts by placing the belly grid again. */
   async place(): Promise<void> {
     await this.pinch("PlaceButton")

@@ -1,5 +1,6 @@
 import {scenariosIndex} from "Leaf.lspkg/Scenarios/decorator/ScenarioIndexDecorator"
 import {ScenarioMetadata} from "Leaf.lspkg/Scenarios/scenario/ScenarioMetadata"
+import {DemoScenario} from "./DemoScenario"
 import {InjectedLogsSiteScenario} from "./InjectedLogsSiteScenario"
 import {NextSiteIsSafeScenario} from "./NextSiteIsSafeScenario"
 import {PickSiteScenario} from "./PickSiteScenario"
@@ -20,6 +21,7 @@ export class LeafIndex extends BaseScriptComponent {
     {id: "c5_thighs_and_week_map", typename: ThighsAndWeekMapScenario.getTypeName()},
     {id: "extra_timed_cards", typename: TimedCardsScenario.getTypeName()},
     {id: "extra_reach_buttons", typename: ReachButtonsScenario.getTypeName()},
-    {id: "extra_reach_sites", typename: ReachSitesScenario.getTypeName()}
+    {id: "extra_reach_sites", typename: ReachSitesScenario.getTypeName()},
+    {id: "demo", typename: DemoScenario.getTypeName()}
   ]
 }
