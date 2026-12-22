@@ -14,3 +14,4 @@ PluginsUserPreferences/
 Support/
 *.esproj.*.lock
 .run/
+*.pem
